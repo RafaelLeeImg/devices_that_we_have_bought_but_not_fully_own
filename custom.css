@@ -1,0 +1,42 @@
+
+.reveal h1 {
+  font-size: 2.8em;
+  color: #64d8cb;
+  text-transform: none;
+}
+
+.reveal h2 {
+  color: #64d8cb;
+  text-transform: none;
+}
+
+.reveal p {
+  color: #ddd;
+}
+
+.reveal .hint {
+  margin-top: 50px;
+  font-size: 0.55em;
+  color: #888;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.card {
+  background: #26364a;
+  border-radius: 15px;
+  padding: 25px;
+  width: 220px;
+  min-height: 140px;
+}
+
+.card h3 {
+  color: #64d8cb;
+  font-size: 1.5em;
+}
+

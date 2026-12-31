@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reveal.js Demo</title>
+
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Page 1 -->
+    <section>
+      <h1>Welcome</h1>
+      <h3>My First Web Presentation</h3>
+      <p>A simple presentation built with Reveal.js</p>
+      <p class="hint">Press → to continue</p>
+    </section>
+
+    <!-- Page 2 -->
+    <section>
+      <h2>About This Project</h2>
+      <div class="content">
+        <div class="card">
+          <h3>01</h3>
+          <p>Simple HTML structure</p>
+        </div>
+        <div class="card">
+          <h3>02</h3>
+          <p>Beautiful CSS styling</p>
+        </div>
+        <div class="card">
+          <h3>03</h3>
+          <p>Smooth transitions</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 3 -->
+    <section>
+      <h1>Thank You!</h1>
+      <p>That's the end of this demo.</p>
+      <p class="hint">Press ← to go back</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: true,
+    transition: 'slide',
+    controls: true,
+    progress: true,
+    center: true
+  });
+</script>
+</body>
+</html>
+
