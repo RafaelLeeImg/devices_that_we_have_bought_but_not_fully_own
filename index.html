@@ -1,80 +1,263 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Reveal.js Demo</title>
+  <title>devices that we have bought but not fully own</title>
+  <!-- devices_that_we_have_bought_but_not_fully_own -->
 
-  <link rel="stylesheet"
-    href="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/reveal.css">
 
-  <link rel="stylesheet"
-    href="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/theme/black.css">
+  <link rel="stylesheet" href="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/theme/black.css">
 
 
   <link rel="stylesheet" href="css/custom.css">
 </head>
 
 <body>
-<div class="reveal">
-  <div class="slides">
+  <div class="reveal">
+    <div class="slides">
+      <style type="text/css">
+        p {
+          text-align: left;
+        }
+      </style>
+      <!-- Page 1 -->
+      <section>
+        <h1>Devices That We Have Bought But Not Fully Own</h1>
+        <h1> -- Upgrade, Fix, Communication And Storage</h1>
+        <h1>Rafael Lee</h1>
+        <!-- <p class="hint">Press → to continue</p> -->
+      </section>
 
-    <!-- Page 1 -->
-    <section>
-      <h1>Devices That We Have Bought But Not Fully Own</h1>
-      <h1> -- Upgrade, Fix, Communication And Storage</h1>
-      <h1>Rafael Lee</h1>
-      <!-- <p class="hint">Press → to continue</p> -->
-    </section>
+      <!-- Page -->
+      <section>
+        <h2>Rafael Lee</h2>
+        <h2>About me:</h2>
+        <p>Software Engineer, Electronics background, repairman</p>
+        <p>rafaellee.img@gmail.com</p>
+      </section>
 
-    <section>
-      <h2>Rafael Lee</h2>
-      <h2>About me:</h2>
-      <p>Software Engineer, Electronics background, repairman</p>
-      <p>rafaellee.img@gmail.com</p>
-    </section>
+      <!-- Page -->
+      <section>
+        <h2>outline:</h2>
+      </section>
 
-    <!-- Page 2 -->
-    <section>
-      <h2>About This Project</h2>
-      <div class="content">
-        <div class="card">
-          <h3>01</h3>
-          <p>Simple HTML structure</p>
+
+      <!-- Page -->
+      <section>
+        <div>
+          We are srounded by electronic devices, as technology evolve, <br>we're losing control of them.
+          <br>
+          -- firmware
+          <br>
+          -- upgrade / downgrade
+          <br>
+          -- communication
+          <br>
+          -- printer
         </div>
-        <div class="card">
-          <h3>02</h3>
-          <p>Beautiful CSS styling</p>
-        </div>
-        <div class="card">
-          <h3>03</h3>
-          <p>Smooth transitions</p>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Page 3 -->
-    <section>
-      <h1>Thank You!</h1>
-      <p>That's the end of this demo.</p>
-      <p class="hint">Press ← to go back</p>
-    </section>
+      <section>
+        <br>
+        Electronics in the good old days:
 
+        <br>
+        <img src="image/old_electronics/MBXY-CR-f210ac2b7c426a351b9a54b09c31ccfa_rotated.jpg" alt="image" width="700"
+          style="border: solid 1px #000000;">
+        <!-- </img> -->
+        <br>
+
+      </section>
+
+
+      <section>
+        What has been changed?
+      </section>
+
+      <section>
+        What has been changed?
+        <br>
+        IC manuals are getting much more thicker.
+        <br>
+        Device mannuals are getting thinner and thinner.
+        <br>
+      </section>
+
+      <section>
+        What has been changed?
+        <br>
+        IC manuals are getting much more thicker.
+        <br>
+        <img src="image/20261231-165500_am62a_maual_retouch.png" alt="image" width="700"
+          style="border: solid 1px #000000;">
+      </section>
+
+      <section>
+        What do we need?
+        <br>
+        Thicker device manuals.
+        <img src="image/original/1envha.jpg" alt="image" width="200" style="border: solid 1px #000000;">
+        <br>
+        <img src="image/original/give_me_more.gif" alt="image" width="500" style="border: solid 1px #000000;">
+        <br>
+      </section>
+
+      <section>
+        What do we need?
+        <br>
+        Schematic sheets.
+        <br>
+        Manuals
+        <br>
+        Reference firmware, drivers, root file systems.
+        <br>
+      </section>
+
+      <section>
+        What can we do?
+        <br>
+        Reverse engineering!!!
+        <br>
+        Xiaomi Mi LED Desk Lamp 1S
+        <br>
+        In 2022, I found that the lamp starts to blinking once in several months. I thought that the lamp is connected
+        from other people.
+        <br>
+        <img src="image/original/51jpQ4pJbfL._AC_SX679_.jpg" alt="image" width="200" style="border: solid 1px #000000;">
+      </section>
+
+      <section>
+        So I decided to rewrite the firmware.
+        <img src="image/original/PXL_20220827_183814287_export.jpg" alt="image" width="700"
+          style="border: solid 1px #000000;">
+      </section>
+
+      <section>
+        <div style="white-space: pre-line;">
+          <style type="text/css">
+            p {
+              text-align: left;
+            }
+          </style>
+
+          <p>
+            ### GPIO Pins
+            01
+            02
+            03 UART_TX, ESP_8285_PIN26
+            04 UART_RX, ESP_8285_PIN25
+            07 warm light PWM 1.6%, ESP_8285_PIN25, GPIO5
+            08 cold light PWM, ESP_8285_PIN16, GPIO4
+            09 rot 1, ESP_8285_PIN10, GPIO12, down right corner of PCB, near the white cable
+            10 rot 2, ESP_8285_PIN12, GPIO13, up right corner of PCB, near black, red, blue cable
+            11 rot button, ESP_8285_PIN14 GPIO2
+            12 reset, ESP_8285_PIN9, GPIO14
+            13 3.3V
+            14 GND
+            15
+            16
+            17 ESP_8285_PIN15, GPIO0
+            18
+            19
+            20
+          </p>
+        </div>
+      </section>
+
+      <section>
+        So I decided to rewrite the firmware.
+        <img src="image/original/PXL_20220827_183814287_export.jpg" alt="image" width="700"
+          style="border: solid 1px #000000;">
+      </section>
+
+      <section>
+        <div style="white-space: pre-line;">
+          <p>
+            ## Log
+            Log from UART, baudrate 74880(from esp8266_start_guide)
+
+            [03:58:14:008] no miio_default found, reconnect after 1s
+            [03:58:14:008] disconnect from ssid miio_default, reason 201
+            [03:58:14:100] reconnect
+            [03:58:16:227] scandone
+            [03:58:16:235] no miio_default found, reconnect after 1s
+            [03:58:16:235] disconnect from ssid miio_default, reason 201
+            [03:58:16:327] reconnect
+            [03:58:18:454] scandone
+          </p>
+        </div>
+      </section>
+
+
+      <section>
+        <div style="white-space: pre-line;">
+          <p>
+            Targets for further work:
+            1, support bluetooth, write an APP on Android(Easy in these days)
+            2, Find the reason why too bright will cause the board restart.
+          </p>
+
+        </div>
+      </section>
+
+
+      <section>
+        <div style="white-space: pre-line;">
+          <p>
+            SSL certificates leak:
+            Trusted Root CA (emSign ECC Root CA - G3 revoked)
+            |
+            v
+            Intermediate CA (EMOVTLSCAG3C.crt, )
+            |
+            v
+            Website SSL Certificate
+            |
+            v
+            TLS connection trusted
+            EMudhra Intermediate CA Certificates Compromised
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div style="white-space: pre-line;">
+          <img src="image/original/20261231-192705_emudhra_leak_certificate.png" alt="image" width="700"
+            style="border: solid 1px #000000;">
+        </div>
+      </section>
+
+      <section>
+        <div style="white-space: pre-line;">
+          <img src="image/original/20261231-192811_emudhra_weak_key.png" alt="image" width="700"
+            style="border: solid 1px #000000;">
+        </div>
+      </section>
+
+      <!-- Page 3 -->
+      <section>
+        <h1>Thank You!</h1>
+        <p>That's the end of this demo.</p>
+        <p class="hint">Press ← to go back</p>
+      </section>
+
+    </div>
   </div>
-</div>
 
-<script src="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/reveal.js"></script>
-<script>
-  Reveal.initialize({
-    hash: true,
-    slideNumber: true,
-    transition: 'slide',
-    controls: true,
-    progress: true,
-    center: true
-  });
-</script>
+  <script src="/dev/shm/d/proj/slide_reveal.js/node_modules/reveal.js/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'none',
+      controls: true,
+      progress: true,
+      center: true
+    });
+  </script>
 </body>
-</html>
 
+</html>
